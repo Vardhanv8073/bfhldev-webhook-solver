@@ -1,0 +1,8 @@
+com\example\bfhldev\dto\GenerateWebhookResponse.class
+com\example\bfhldev\service\StartupProcessor.class
+com\example\bfhldev\BfhldevApplication.class
+com\example\bfhldev\repository\SubmissionResultRepository.class
+com\example\bfhldev\model\SubmissionResult.class
+com\example\bfhldev\dto\GenerateWebhookRequest.class
+com\example\bfhldev\dto\TestWebhookRequest.class
+com\example\bfhldev\config\WebClientConfig.class
